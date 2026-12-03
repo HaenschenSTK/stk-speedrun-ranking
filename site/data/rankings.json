@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T04:18:08.060186Z",
+  "generated_at": "2026-12-03T17:34:01.325747Z",
   "source": {
     "name": "speedrun.com",
     "url": "https://www.speedrun.com/stk"
@@ -22,8 +22,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:17:54.247745Z",
-      "last_full_audit_at": "2026-12-03T04:17:54.247745Z"
+      "last_synced_at": "2026-12-03T17:33:47.903784Z",
+      "last_full_audit_at": "2026-12-03T17:33:47.903784Z"
     },
     {
       "slug": "around-the-lighthouse",
@@ -32,8 +32,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:17:54.911566Z",
-      "last_full_audit_at": "2026-12-03T04:17:54.911566Z"
+      "last_synced_at": "2026-12-03T17:33:48.311677Z",
+      "last_full_audit_at": "2026-12-03T17:33:48.311677Z"
     },
     {
       "slug": "black-forest",
@@ -42,8 +42,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:17:55.564521Z",
-      "last_full_audit_at": "2026-12-03T04:17:55.564521Z"
+      "last_synced_at": "2026-12-03T17:33:48.947375Z",
+      "last_full_audit_at": "2026-12-03T17:33:48.947375Z"
     },
     {
       "slug": "candela-city",
@@ -52,8 +52,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:17:56.212799Z",
-      "last_full_audit_at": "2026-12-03T04:17:56.212799Z"
+      "last_synced_at": "2026-12-03T17:33:49.583873Z",
+      "last_full_audit_at": "2026-12-03T17:33:49.583873Z"
     },
     {
       "slug": "cocoa-temple",
@@ -62,8 +62,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:17:56.788881Z",
-      "last_full_audit_at": "2026-12-03T04:17:56.788881Z"
+      "last_synced_at": "2026-12-03T17:33:50.234516Z",
+      "last_full_audit_at": "2026-12-03T17:33:50.234516Z"
     },
     {
       "slug": "cornfield-crossing",
@@ -72,8 +72,8 @@
       "has_glitches": true,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:17:57.525265Z",
-      "last_full_audit_at": "2026-12-03T04:17:57.525265Z"
+      "last_synced_at": "2026-12-03T17:33:50.903601Z",
+      "last_full_audit_at": "2026-12-03T17:33:50.903601Z"
     },
     {
       "slug": "drainage-dash",
@@ -82,8 +82,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": true,
-      "last_synced_at": "2026-12-03T04:17:58.205624Z",
-      "last_full_audit_at": "2026-12-03T04:17:58.205624Z"
+      "last_synced_at": "2026-12-03T17:33:51.528055Z",
+      "last_full_audit_at": "2026-12-03T17:33:51.528055Z"
     },
     {
       "slug": "fort-magma",
@@ -92,8 +92,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:17:58.701422Z",
-      "last_full_audit_at": "2026-12-03T04:17:58.701422Z"
+      "last_synced_at": "2026-12-03T17:33:52.140577Z",
+      "last_full_audit_at": "2026-12-03T17:33:52.140577Z"
     },
     {
       "slug": "freytra-peaks",
@@ -102,8 +102,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": true,
-      "last_synced_at": "2026-12-03T04:17:59.465440Z",
-      "last_full_audit_at": "2026-12-03T04:17:59.465440Z"
+      "last_synced_at": "2026-12-03T17:33:52.836643Z",
+      "last_full_audit_at": "2026-12-03T17:33:52.836643Z"
     },
     {
       "slug": "gran-paradiso-island",
@@ -112,8 +112,8 @@
       "has_glitches": true,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:17:53.817618Z",
-      "last_full_audit_at": "2026-12-03T04:17:53.817618Z"
+      "last_synced_at": "2026-12-03T17:33:46.984311Z",
+      "last_full_audit_at": "2026-12-03T17:33:46.984311Z"
     },
     {
       "slug": "hacienda",
@@ -122,8 +122,8 @@
       "has_glitches": true,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:00.001153Z",
-      "last_full_audit_at": "2026-12-03T04:18:00.001153Z"
+      "last_synced_at": "2026-12-03T17:33:53.448068Z",
+      "last_full_audit_at": "2026-12-03T17:33:53.448068Z"
     },
     {
       "slug": "minigolf",
@@ -132,8 +132,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:00.799453Z",
-      "last_full_audit_at": "2026-12-03T04:18:00.799453Z"
+      "last_synced_at": "2026-12-03T17:33:54.181926Z",
+      "last_full_audit_at": "2026-12-03T17:33:54.181926Z"
     },
     {
       "slug": "nessies-pond",
@@ -142,8 +142,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:01.335947Z",
-      "last_full_audit_at": "2026-12-03T04:18:01.335947Z"
+      "last_synced_at": "2026-12-03T17:33:54.761792Z",
+      "last_full_audit_at": "2026-12-03T17:33:54.761792Z"
     },
     {
       "slug": "northern-resort",
@@ -152,8 +152,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:02.063661Z",
-      "last_full_audit_at": "2026-12-03T04:18:02.063661Z"
+      "last_synced_at": "2026-12-03T17:33:55.453393Z",
+      "last_full_audit_at": "2026-12-03T17:33:55.453393Z"
     },
     {
       "slug": "old-mine",
@@ -162,8 +162,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:17:52.075211Z",
-      "last_full_audit_at": "2026-12-03T04:17:52.075211Z"
+      "last_synced_at": "2026-12-03T17:33:46.210556Z",
+      "last_full_audit_at": "2026-12-03T17:33:46.210556Z"
     },
     {
       "slug": "olivers-math-class",
@@ -172,8 +172,8 @@
       "has_glitches": true,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:02.711147Z",
-      "last_full_audit_at": "2026-12-03T04:18:02.711147Z"
+      "last_synced_at": "2026-12-03T17:33:56.076392Z",
+      "last_full_audit_at": "2026-12-03T17:33:56.076392Z"
     },
     {
       "slug": "ravenbridge-mansion",
@@ -182,8 +182,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:03.485258Z",
-      "last_full_audit_at": "2026-12-03T04:18:03.485258Z"
+      "last_synced_at": "2026-12-03T17:33:56.759708Z",
+      "last_full_audit_at": "2026-12-03T17:33:56.759708Z"
     },
     {
       "slug": "shifting-sands",
@@ -192,8 +192,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:04.052023Z",
-      "last_full_audit_at": "2026-12-03T04:18:04.052023Z"
+      "last_synced_at": "2026-12-03T17:33:57.403657Z",
+      "last_full_audit_at": "2026-12-03T17:33:57.403657Z"
     },
     {
       "slug": "snow-peak",
@@ -202,8 +202,8 @@
       "has_glitches": true,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:04.677801Z",
-      "last_full_audit_at": "2026-12-03T04:18:04.677801Z"
+      "last_synced_at": "2026-12-03T17:33:58.038931Z",
+      "last_full_audit_at": "2026-12-03T17:33:58.038931Z"
     },
     {
       "slug": "stk-enterprise",
@@ -212,8 +212,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:05.315363Z",
-      "last_full_audit_at": "2026-12-03T04:18:05.315363Z"
+      "last_synced_at": "2026-12-03T17:33:58.689399Z",
+      "last_full_audit_at": "2026-12-03T17:33:58.689399Z"
     },
     {
       "slug": "volcan-island",
@@ -222,8 +222,8 @@
       "has_glitches": true,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:05.880099Z",
-      "last_full_audit_at": "2026-12-03T04:18:05.880099Z"
+      "last_synced_at": "2026-12-03T17:33:59.316388Z",
+      "last_full_audit_at": "2026-12-03T17:33:59.316388Z"
     },
     {
       "slug": "xr591",
@@ -232,8 +232,8 @@
       "has_glitches": false,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:06.635978Z",
-      "last_full_audit_at": "2026-12-03T04:18:06.635978Z"
+      "last_synced_at": "2026-12-03T17:34:00.006442Z",
+      "last_full_audit_at": "2026-12-03T17:34:00.006442Z"
     },
     {
       "slug": "zen-garden",
@@ -242,8 +242,8 @@
       "has_glitches": true,
       "category_id": "7kj1gq4k",
       "bonus": false,
-      "last_synced_at": "2026-12-03T04:18:07.405331Z",
-      "last_full_audit_at": "2026-12-03T04:18:07.405331Z"
+      "last_synced_at": "2026-12-03T17:34:00.669692Z",
+      "last_full_audit_at": "2026-12-03T17:34:00.669692Z"
     }
   ],
   "boards": [
@@ -3671,24 +3671,24 @@
           "verified_at": "2025-10-05T09:15:55.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 36615733060186,
-            "total_days": 423.79320671511573,
-            "longest_reign_days": 423.79320671511573,
-            "current_reign_days": 423.79320671511573,
+            "total_duration_us": 36663486325747,
+            "total_days": 424.3459065479977,
+            "longest_reign_days": 424.3459065479977,
+            "current_reign_days": 424.3459065479977,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2025-10-05T09:15:55.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 36615733060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 36663486325747,
                 "records": [
                   {
                     "run_id": "zg6439vm",
                     "source_url": "https://www.speedrun.com/stk/runs/zg6439vm"
                   }
                 ],
-                "days": 423.79320671511573
+                "days": 424.3459065479977
               }
             ]
           }
@@ -5632,17 +5632,17 @@
           "verified_at": "2026-12-03T02:11:36.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 1798690060186,
-            "total_days": 20.818171992893518,
-            "longest_reign_days": 20.818171992893518,
-            "current_reign_days": 20.818171992893518,
+            "total_duration_us": 1846443325747,
+            "total_days": 21.370871825775463,
+            "longest_reign_days": 21.370871825775463,
+            "current_reign_days": 21.370871825775463,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-11-12T08:39:58.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 1798690060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 1846443325747,
                 "records": [
                   {
                     "run_id": "yvkwkoxm",
@@ -5661,7 +5661,7 @@
                     "source_url": "https://www.speedrun.com/stk/runs/mrge407z"
                   }
                 ],
-                "days": 20.818171992893518
+                "days": 21.370871825775463
               }
             ]
           }
@@ -6187,10 +6187,10 @@
           "verified_at": "2026-11-21T21:16:34.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 1411828060186,
-            "total_days": 16.340602548449073,
-            "longest_reign_days": 11.292755326226851,
-            "current_reign_days": 11.292755326226851,
+            "total_duration_us": 1459581325747,
+            "total_days": 16.89330238133102,
+            "longest_reign_days": 11.845455159108797,
+            "current_reign_days": 11.845455159108797,
             "reign_count": 2,
             "reigns": [
               {
@@ -6209,15 +6209,15 @@
               {
                 "started_at": "2026-11-21T21:16:34.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 975694060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 1023447325747,
                 "records": [
                   {
                     "run_id": "y4d5gxdy",
                     "source_url": "https://www.speedrun.com/stk/runs/y4d5gxdy"
                   }
                 ],
-                "days": 11.292755326226851
+                "days": 11.845455159108797
               }
             ]
           }
@@ -6240,24 +6240,24 @@
           "verified_at": "2026-11-09T01:47:59.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 2082609060186,
-            "total_days": 24.104271529930557,
-            "longest_reign_days": 24.104271529930557,
-            "current_reign_days": 24.104271529930557,
+            "total_duration_us": 2130362325747,
+            "total_days": 24.6569713628125,
+            "longest_reign_days": 24.6569713628125,
+            "current_reign_days": 24.6569713628125,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-11-09T01:47:59.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 2082609060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 2130362325747,
                 "records": [
                   {
                     "run_id": "y44p7eny",
                     "source_url": "https://www.speedrun.com/stk/runs/y44p7eny"
                   }
                 ],
-                "days": 24.104271529930557
+                "days": 24.6569713628125
               }
             ]
           }
@@ -6280,24 +6280,24 @@
           "verified_at": "2026-10-03T19:32:55.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 5215513060186,
-            "total_days": 60.36473449289352,
-            "longest_reign_days": 60.36473449289352,
-            "current_reign_days": 60.36473449289352,
+            "total_duration_us": 5263266325747,
+            "total_days": 60.91743432577546,
+            "longest_reign_days": 60.91743432577546,
+            "current_reign_days": 60.91743432577546,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-10-03T19:32:55.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 5215513060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 5263266325747,
                 "records": [
                   {
                     "run_id": "y24noq9z",
                     "source_url": "https://www.speedrun.com/stk/runs/y24noq9z"
                   }
                 ],
-                "days": 60.36473449289352
+                "days": 60.91743432577546
               }
             ]
           }
@@ -6320,24 +6320,24 @@
           "verified_at": "2026-10-15T03:22:21.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 4236947060186,
-            "total_days": 49.03873912252315,
-            "longest_reign_days": 49.03873912252315,
-            "current_reign_days": 49.03873912252315,
+            "total_duration_us": 4284700325747,
+            "total_days": 49.591438955405096,
+            "longest_reign_days": 49.591438955405096,
+            "current_reign_days": 49.591438955405096,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-10-15T03:22:21.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 4236947060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 4284700325747,
                 "records": [
                   {
                     "run_id": "z04kn29y",
                     "source_url": "https://www.speedrun.com/stk/runs/z04kn29y"
                   }
                 ],
-                "days": 49.03873912252315
+                "days": 49.591438955405096
               }
             ]
           }
@@ -6412,24 +6412,24 @@
           "verified_at": "2026-09-17T07:32:27.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 6641141060186,
-            "total_days": 76.86505856696759,
-            "longest_reign_days": 76.86505856696759,
-            "current_reign_days": 76.86505856696759,
+            "total_duration_us": 6688894325747,
+            "total_days": 77.41775839984953,
+            "longest_reign_days": 77.41775839984953,
+            "current_reign_days": 77.41775839984953,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-09-17T07:32:27.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 6641141060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 6688894325747,
                 "records": [
                   {
                     "run_id": "zqo8vqxy",
                     "source_url": "https://www.speedrun.com/stk/runs/zqo8vqxy"
                   }
                 ],
-                "days": 76.86505856696759
+                "days": 77.41775839984953
               }
             ]
           }
@@ -6739,24 +6739,24 @@
           "verified_at": "2026-10-02T03:46:15.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 5358713060186,
-            "total_days": 62.02214190030092,
-            "longest_reign_days": 62.02214190030092,
-            "current_reign_days": 62.02214190030092,
+            "total_duration_us": 5406466325747,
+            "total_days": 62.57484173318287,
+            "longest_reign_days": 62.57484173318287,
+            "current_reign_days": 62.57484173318287,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-10-02T03:46:15.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 5358713060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 5406466325747,
                 "records": [
                   {
                     "run_id": "z048nqey",
                     "source_url": "https://www.speedrun.com/stk/runs/z048nqey"
                   }
                 ],
-                "days": 62.02214190030092
+                "days": 62.57484173318287
               }
             ]
           }
@@ -6779,10 +6779,10 @@
           "verified_at": "2026-10-15T03:16:05.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 13857223060186,
-            "total_days": 160.38452615956018,
+            "total_duration_us": 13904976325747,
+            "total_days": 160.93722599244214,
             "longest_reign_days": 111.34143518518519,
-            "current_reign_days": 49.043090974375,
+            "current_reign_days": 49.59579080725695,
             "reign_count": 2,
             "reigns": [
               {
@@ -6805,15 +6805,15 @@
               {
                 "started_at": "2026-10-15T03:16:05.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 4237323060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 4285076325747,
                 "records": [
                   {
                     "run_id": "znl5jg7y",
                     "source_url": "https://www.speedrun.com/stk/runs/znl5jg7y"
                   }
                 ],
-                "days": 49.043090974375
+                "days": 49.59579080725695
               }
             ]
           }
@@ -6836,17 +6836,17 @@
           "verified_at": "2026-07-27T15:34:10.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 12544427060186,
-            "total_days": 145.19012801141204,
-            "longest_reign_days": 145.19012801141204,
-            "current_reign_days": 145.19012801141204,
+            "total_duration_us": 12592180325747,
+            "total_days": 145.74282784429397,
+            "longest_reign_days": 145.74282784429397,
+            "current_reign_days": 145.74282784429397,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-07-10T23:44:21.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 12544427060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 12592180325747,
                 "records": [
                   {
                     "run_id": "m34oe3qz",
@@ -6857,7 +6857,7 @@
                     "source_url": "https://www.speedrun.com/stk/runs/mkn7lk5m"
                   }
                 ],
-                "days": 145.19012801141204
+                "days": 145.74282784429397
               }
             ]
           }
@@ -6906,24 +6906,24 @@
           "verified_at": "2026-11-26T05:19:47.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 601101060186,
-            "total_days": 6.957188196597222,
-            "longest_reign_days": 6.957188196597222,
-            "current_reign_days": 6.957188196597222,
+            "total_duration_us": 648854325747,
+            "total_days": 7.509888029479167,
+            "longest_reign_days": 7.509888029479167,
+            "current_reign_days": 7.509888029479167,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-11-26T05:19:47.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 601101060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 648854325747,
                 "records": [
                   {
                     "run_id": "y9r22evy",
                     "source_url": "https://www.speedrun.com/stk/runs/y9r22evy"
                   }
                 ],
-                "days": 6.957188196597222
+                "days": 7.509888029479167
               }
             ]
           }
@@ -7392,10 +7392,10 @@
           "verified_at": "2025-01-20T16:37:52.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 97094203060186,
-            "total_days": 1123.7754983817824,
-            "longest_reign_days": 681.4862969928935,
-            "current_reign_days": 681.4862969928935,
+            "total_duration_us": 97141956325747,
+            "total_days": 1124.3281982146643,
+            "longest_reign_days": 682.0389968257755,
+            "current_reign_days": 682.0389968257755,
             "reign_count": 3,
             "reigns": [
               {
@@ -7427,15 +7427,15 @@
               {
                 "started_at": "2025-01-20T16:37:52.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 58880416060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 58928169325747,
                 "records": [
                   {
                     "run_id": "y4j7jq2y",
                     "source_url": "https://www.speedrun.com/stk/runs/y4j7jq2y"
                   }
                 ],
-                "days": 681.4862969928935
+                "days": 682.0389968257755
               }
             ]
           }
@@ -7458,24 +7458,24 @@
           "verified_at": "2023-10-19T00:19:11.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 98596737060186,
-            "total_days": 1141.1659381965972,
-            "longest_reign_days": 1141.1659381965972,
-            "current_reign_days": 1141.1659381965972,
+            "total_duration_us": 98644490325747,
+            "total_days": 1141.7186380294793,
+            "longest_reign_days": 1141.7186380294793,
+            "current_reign_days": 1141.7186380294793,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2023-10-19T00:19:11.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 98596737060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 98644490325747,
                 "records": [
                   {
                     "run_id": "me090r3z",
                     "source_url": "https://www.speedrun.com/stk/runs/me090r3z"
                   }
                 ],
-                "days": 1141.1659381965972
+                "days": 1141.7186380294793
               }
             ]
           }
@@ -7713,24 +7713,24 @@
           "verified_at": "2023-11-19T18:30:14.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 95852874060186,
-            "total_days": 1109.4082645854862,
-            "longest_reign_days": 1109.4082645854862,
-            "current_reign_days": 1109.4082645854862,
+            "total_duration_us": 95900627325747,
+            "total_days": 1109.9609644183681,
+            "longest_reign_days": 1109.9609644183681,
+            "current_reign_days": 1109.9609644183681,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2023-11-19T18:30:14.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 95852874060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 95900627325747,
                 "records": [
                   {
                     "run_id": "mkqko8lm",
                     "source_url": "https://www.speedrun.com/stk/runs/mkqko8lm"
                   }
                 ],
-                "days": 1109.4082645854862
+                "days": 1109.9609644183681
               }
             ]
           }
@@ -8157,17 +8157,17 @@
           "verified_at": "2023-11-30T15:40:19.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 95410937060186,
-            "total_days": 1104.293253011412,
-            "longest_reign_days": 1104.293253011412,
-            "current_reign_days": 1104.293253011412,
+            "total_duration_us": 95458690325747,
+            "total_days": 1104.845952844294,
+            "longest_reign_days": 1104.845952844294,
+            "current_reign_days": 1104.845952844294,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2023-11-24T21:15:51.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 95410937060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 95458690325747,
                 "records": [
                   {
                     "run_id": "yoovvn7y",
@@ -8178,7 +8178,7 @@
                     "source_url": "https://www.speedrun.com/stk/runs/z0xn774z"
                   }
                 ],
-                "days": 1104.293253011412
+                "days": 1104.845952844294
               }
             ]
           }
@@ -8201,24 +8201,24 @@
           "verified_at": "2023-11-19T18:13:50.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 95853858060186,
-            "total_days": 1109.419653474375,
-            "longest_reign_days": 1109.419653474375,
-            "current_reign_days": 1109.419653474375,
+            "total_duration_us": 95901611325747,
+            "total_days": 1109.972353307257,
+            "longest_reign_days": 1109.972353307257,
+            "current_reign_days": 1109.972353307257,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2023-11-19T18:13:50.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 95853858060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 95901611325747,
                 "records": [
                   {
                     "run_id": "y4xd3xkz",
                     "source_url": "https://www.speedrun.com/stk/runs/y4xd3xkz"
                   }
                 ],
-                "days": 1109.419653474375
+                "days": 1109.972353307257
               }
             ]
           }
@@ -8391,24 +8391,24 @@
           "verified_at": "2023-11-19T22:41:02.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 95837826060186,
-            "total_days": 1109.2340979188195,
-            "longest_reign_days": 1109.2340979188195,
-            "current_reign_days": 1109.2340979188195,
+            "total_duration_us": 95885579325747,
+            "total_days": 1109.7867977517014,
+            "longest_reign_days": 1109.7867977517014,
+            "current_reign_days": 1109.7867977517014,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2023-11-19T22:41:02.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 95837826060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 95885579325747,
                 "records": [
                   {
                     "run_id": "y9kvp1rz",
                     "source_url": "https://www.speedrun.com/stk/runs/y9kvp1rz"
                   }
                 ],
-                "days": 1109.2340979188195
+                "days": 1109.7867977517014
               }
             ]
           }
@@ -8484,24 +8484,24 @@
           "verified_at": "2023-11-19T22:40:51.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 95837837060186,
-            "total_days": 1109.2342252336343,
-            "longest_reign_days": 1109.2342252336343,
-            "current_reign_days": 1109.2342252336343,
+            "total_duration_us": 95885590325747,
+            "total_days": 1109.7869250665162,
+            "longest_reign_days": 1109.7869250665162,
+            "current_reign_days": 1109.7869250665162,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2023-11-19T22:40:51.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 95837837060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 95885590325747,
                 "records": [
                   {
                     "run_id": "znep93vz",
                     "source_url": "https://www.speedrun.com/stk/runs/znep93vz"
                   }
                 ],
-                "days": 1109.2342252336343
+                "days": 1109.7869250665162
               }
             ]
           }
@@ -8684,24 +8684,24 @@
           "verified_at": "2022-11-18T03:53:30.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 127527878060186,
-            "total_days": 1476.0171071780787,
-            "longest_reign_days": 1476.0171071780787,
-            "current_reign_days": 1476.0171071780787,
+            "total_duration_us": 127575631325747,
+            "total_days": 1476.5698070109606,
+            "longest_reign_days": 1476.5698070109606,
+            "current_reign_days": 1476.5698070109606,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2022-11-18T03:53:30.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 127527878060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 127575631325747,
                 "records": [
                   {
                     "run_id": "zq9oxqxy",
                     "source_url": "https://www.speedrun.com/stk/runs/zq9oxqxy"
                   }
                 ],
-                "days": 1476.0171071780787
+                "days": 1476.5698070109606
               }
             ]
           }
@@ -8768,24 +8768,24 @@
           "verified_at": "2023-11-19T18:28:25.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 95852983060186,
-            "total_days": 1109.40952615956,
-            "longest_reign_days": 1109.40952615956,
-            "current_reign_days": 1109.40952615956,
+            "total_duration_us": 95900736325747,
+            "total_days": 1109.9622259924422,
+            "longest_reign_days": 1109.9622259924422,
+            "current_reign_days": 1109.9622259924422,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2023-11-19T18:28:25.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 95852983060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 95900736325747,
                 "records": [
                   {
                     "run_id": "z1kpv5wy",
                     "source_url": "https://www.speedrun.com/stk/runs/z1kpv5wy"
                   }
                 ],
-                "days": 1109.40952615956
+                "days": 1109.9622259924422
               }
             ]
           }
@@ -9647,24 +9647,24 @@
           "verified_at": "2026-06-19T02:46:29.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 14434299060186,
-            "total_days": 167.06364652993057,
-            "longest_reign_days": 167.06364652993057,
-            "current_reign_days": 167.06364652993057,
+            "total_duration_us": 14482052325747,
+            "total_days": 167.6163463628125,
+            "longest_reign_days": 167.6163463628125,
+            "current_reign_days": 167.6163463628125,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-06-19T02:46:29.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 14434299060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 14482052325747,
                 "records": [
                   {
                     "run_id": "mkx6rqvz",
                     "source_url": "https://www.speedrun.com/stk/runs/mkx6rqvz"
                   }
                 ],
-                "days": 167.06364652993057
+                "days": 167.6163463628125
               }
             ]
           }
@@ -9713,10 +9713,10 @@
           "verified_at": "2026-06-19T02:42:49.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 14563815060186,
-            "total_days": 168.56267430770833,
-            "longest_reign_days": 167.06619282622685,
-            "current_reign_days": 167.06619282622685,
+            "total_duration_us": 14611568325747,
+            "total_days": 169.1153741405903,
+            "longest_reign_days": 167.6188926591088,
+            "current_reign_days": 167.6188926591088,
             "reign_count": 3,
             "reigns": [
               {
@@ -9748,15 +9748,15 @@
               {
                 "started_at": "2026-06-19T02:42:49.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 14434519060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 14482272325747,
                 "records": [
                   {
                     "run_id": "medqpw9y",
                     "source_url": "https://www.speedrun.com/stk/runs/medqpw9y"
                   }
                 ],
-                "days": 167.06619282622685
+                "days": 167.6188926591088
               }
             ]
           }
@@ -11837,10 +11837,10 @@
           "verified_at": "2021-03-14T11:25:55.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 232926683060186,
-            "total_days": 2695.9106835669677,
-            "longest_reign_days": 2665.714977548449,
-            "current_reign_days": 2665.714977548449,
+            "total_duration_us": 232974436325747,
+            "total_days": 2696.4633833998496,
+            "longest_reign_days": 2666.267677381331,
+            "current_reign_days": 2666.267677381331,
             "reign_count": 4,
             "reigns": [
               {
@@ -11889,8 +11889,8 @@
               {
                 "started_at": "2019-08-16T11:08:34.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 230317774060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 230365527325747,
                 "records": [
                   {
                     "run_id": "m31r56gz",
@@ -11917,7 +11917,7 @@
                     "source_url": "https://www.speedrun.com/stk/runs/mk7olq1y"
                   }
                 ],
-                "days": 2665.714977548449
+                "days": 2666.267677381331
               }
             ]
           }
@@ -12455,10 +12455,10 @@
           "verified_at": "2021-10-09T13:53:16.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 230193955060186,
-            "total_days": 2664.281887270671,
-            "longest_reign_days": 2437.7557414373377,
-            "current_reign_days": 2437.7557414373377,
+            "total_duration_us": 230241708325747,
+            "total_days": 2664.834587103553,
+            "longest_reign_days": 2438.30844127022,
+            "current_reign_days": 2438.30844127022,
             "reign_count": 5,
             "reigns": [
               {
@@ -12528,8 +12528,8 @@
               {
                 "started_at": "2020-03-31T10:09:52.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 210622096060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 210669849325747,
                 "records": [
                   {
                     "run_id": "y4w9pwdm",
@@ -12544,7 +12544,7 @@
                     "source_url": "https://www.speedrun.com/stk/runs/m77ngv0m"
                   }
                 ],
-                "days": 2437.7557414373377
+                "days": 2438.30844127022
               }
             ]
           }
@@ -13047,10 +13047,10 @@
           "verified_at": "2025-05-03T08:57:29.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 89132509060186,
-            "total_days": 1031.6262622706713,
-            "longest_reign_days": 578.8060076410417,
-            "current_reign_days": 578.8060076410417,
+            "total_duration_us": 89180262325747,
+            "total_days": 1032.1789621035532,
+            "longest_reign_days": 579.3587074739236,
+            "current_reign_days": 579.3587074739236,
             "reign_count": 4,
             "reigns": [
               {
@@ -13095,15 +13095,15 @@
               {
                 "started_at": "2025-05-03T08:57:29.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 50008839060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 50056592325747,
                 "records": [
                   {
                     "run_id": "y8g9251z",
                     "source_url": "https://www.speedrun.com/stk/runs/y8g9251z"
                   }
                 ],
-                "days": 578.8060076410417
+                "days": 579.3587074739236
               }
             ]
           }
@@ -14099,17 +14099,17 @@
           "verified_at": "2025-09-10T01:38:57.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 62809792060186,
-            "total_days": 726.9651858817824,
-            "longest_reign_days": 726.9651858817824,
-            "current_reign_days": 726.9651858817824,
+            "total_duration_us": 62857545325747,
+            "total_days": 727.5178857146643,
+            "longest_reign_days": 727.5178857146643,
+            "current_reign_days": 727.5178857146643,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2024-12-06T05:08:16.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 62809792060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 62857545325747,
                 "records": [
                   {
                     "run_id": "ydvq00xy",
@@ -14128,7 +14128,7 @@
                     "source_url": "https://www.speedrun.com/stk/runs/y8g7n5xz"
                   }
                 ],
-                "days": 726.9651858817824
+                "days": 727.5178857146643
               }
             ]
           }
@@ -14151,24 +14151,24 @@
           "verified_at": "2025-09-23T00:51:52.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 37682776060186,
-            "total_days": 436.14324143733796,
-            "longest_reign_days": 436.14324143733796,
-            "current_reign_days": 436.14324143733796,
+            "total_duration_us": 37730529325747,
+            "total_days": 436.6959412702199,
+            "longest_reign_days": 436.6959412702199,
+            "current_reign_days": 436.6959412702199,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2025-09-23T00:51:52.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 37682776060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 37730529325747,
                 "records": [
                   {
                     "run_id": "mkrlvwlz",
                     "source_url": "https://www.speedrun.com/stk/runs/mkrlvwlz"
                   }
                 ],
-                "days": 436.14324143733796
+                "days": 436.6959412702199
               }
             ]
           }
@@ -14191,24 +14191,24 @@
           "verified_at": "2026-09-17T07:43:46.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 6640462060186,
-            "total_days": 76.8571997706713,
-            "longest_reign_days": 76.8571997706713,
-            "current_reign_days": 76.8571997706713,
+            "total_duration_us": 6688215325747,
+            "total_days": 77.40989960355324,
+            "longest_reign_days": 77.40989960355324,
+            "current_reign_days": 77.40989960355324,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-09-17T07:43:46.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 6640462060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 6688215325747,
                 "records": [
                   {
                     "run_id": "mknpknxm",
                     "source_url": "https://www.speedrun.com/stk/runs/mknpknxm"
                   }
                 ],
-                "days": 76.8571997706713
+                "days": 77.40989960355324
               }
             ]
           }
@@ -14231,10 +14231,10 @@
           "verified_at": "2025-10-26T17:13:03.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 41310019060186,
-            "total_days": 478.12522060400465,
-            "longest_reign_days": 402.46186412252314,
-            "current_reign_days": 402.46186412252314,
+            "total_duration_us": 41357772325747,
+            "total_days": 478.67792043688655,
+            "longest_reign_days": 403.0145639554051,
+            "current_reign_days": 403.0145639554051,
             "reign_count": 2,
             "reigns": [
               {
@@ -14253,15 +14253,15 @@
               {
                 "started_at": "2025-10-26T17:13:03.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 34772705060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 34820458325747,
                 "records": [
                   {
                     "run_id": "yo5k1ndz",
                     "source_url": "https://www.speedrun.com/stk/runs/yo5k1ndz"
                   }
                 ],
-                "days": 402.46186412252314
+                "days": 403.0145639554051
               }
             ]
           }
@@ -14324,24 +14324,24 @@
           "verified_at": "2026-11-09T16:55:14.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 2028174060186,
-            "total_days": 23.474236807708333,
-            "longest_reign_days": 23.474236807708333,
-            "current_reign_days": 23.474236807708333,
+            "total_duration_us": 2075927325747,
+            "total_days": 24.02693664059028,
+            "longest_reign_days": 24.02693664059028,
+            "current_reign_days": 24.02693664059028,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-11-09T16:55:14.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 2028174060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 2075927325747,
                 "records": [
                   {
                     "run_id": "y24lv8jz",
                     "source_url": "https://www.speedrun.com/stk/runs/y24lv8jz"
                   }
                 ],
-                "days": 23.474236807708333
+                "days": 24.02693664059028
               }
             ]
           }
@@ -14364,17 +14364,17 @@
           "verified_at": "2026-11-11T04:06:11.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 36614027060186,
-            "total_days": 423.7734613447454,
-            "longest_reign_days": 423.7734613447454,
-            "current_reign_days": 423.7734613447454,
+            "total_duration_us": 36661780325747,
+            "total_days": 424.32616117762734,
+            "longest_reign_days": 424.32616117762734,
+            "current_reign_days": 424.32616117762734,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2025-10-05T09:44:21.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 36614027060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 36661780325747,
                 "records": [
                   {
                     "run_id": "yw5p1npy",
@@ -14385,7 +14385,7 @@
                     "source_url": "https://www.speedrun.com/stk/runs/z04vx58y"
                   }
                 ],
-                "days": 423.7734613447454
+                "days": 424.32616117762734
               }
             ]
           }
@@ -14408,24 +14408,24 @@
           "verified_at": "2026-09-17T07:39:43.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 6640705060186,
-            "total_days": 76.86001227067129,
-            "longest_reign_days": 76.86001227067129,
-            "current_reign_days": 76.86001227067129,
+            "total_duration_us": 6688458325747,
+            "total_days": 77.41271210355325,
+            "longest_reign_days": 77.41271210355325,
+            "current_reign_days": 77.41271210355325,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-09-17T07:39:43.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 6640705060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 6688458325747,
                 "records": [
                   {
                     "run_id": "m74n644m",
                     "source_url": "https://www.speedrun.com/stk/runs/m74n644m"
                   }
                 ],
-                "days": 76.86001227067129
+                "days": 77.41271210355325
               }
             ]
           }
@@ -14448,24 +14448,24 @@
           "verified_at": "2026-09-23T19:08:51.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 6080957060186,
-            "total_days": 70.38144745585649,
-            "longest_reign_days": 70.38144745585649,
-            "current_reign_days": 70.38144745585649,
+            "total_duration_us": 6128710325747,
+            "total_days": 70.93414728873843,
+            "longest_reign_days": 70.93414728873843,
+            "current_reign_days": 70.93414728873843,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-09-23T19:08:51.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 6080957060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 6128710325747,
                 "records": [
                   {
                     "run_id": "mkn15xxm",
                     "source_url": "https://www.speedrun.com/stk/runs/mkn15xxm"
                   }
                 ],
-                "days": 70.38144745585649
+                "days": 70.93414728873843
               }
             ]
           }
@@ -14488,10 +14488,10 @@
           "verified_at": "2026-11-07T03:38:21.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 2282801060186,
-            "total_days": 26.421308566967593,
-            "longest_reign_days": 26.027628011412038,
-            "current_reign_days": 26.027628011412038,
+            "total_duration_us": 2330554325747,
+            "total_days": 26.974008399849538,
+            "longest_reign_days": 26.580327844293983,
+            "current_reign_days": 26.580327844293983,
             "reign_count": 2,
             "reigns": [
               {
@@ -14510,15 +14510,15 @@
               {
                 "started_at": "2026-11-07T03:38:21.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 2248787060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 2296540325747,
                 "records": [
                   {
                     "run_id": "m34ed4wz",
                     "source_url": "https://www.speedrun.com/stk/runs/m34ed4wz"
                   }
                 ],
-                "days": 26.027628011412038
+                "days": 26.580327844293983
               }
             ]
           }
@@ -14541,24 +14541,24 @@
           "verified_at": "2025-01-24T18:41:32.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 58527396060186,
-            "total_days": 677.4004173632638,
-            "longest_reign_days": 677.4004173632638,
-            "current_reign_days": 677.4004173632638,
+            "total_duration_us": 58575149325747,
+            "total_days": 677.9531171961459,
+            "longest_reign_days": 677.9531171961459,
+            "current_reign_days": 677.9531171961459,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2025-01-24T18:41:32.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 58527396060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 58575149325747,
                 "records": [
                   {
                     "run_id": "zxjlleey",
                     "source_url": "https://www.speedrun.com/stk/runs/zxjlleey"
                   }
                 ],
-                "days": 677.4004173632638
+                "days": 677.9531171961459
               }
             ]
           }
@@ -14581,10 +14581,10 @@
           "verified_at": "2026-11-09T16:50:56.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 8220390060186,
-            "total_days": 95.143403474375,
+            "total_duration_us": 8268143325747,
+            "total_days": 95.69610330725695,
             "longest_reign_days": 53.04056712962963,
-            "current_reign_days": 23.477222918819443,
+            "current_reign_days": 24.02992275170139,
             "reign_count": 3,
             "reigns": [
               {
@@ -14616,15 +14616,15 @@
               {
                 "started_at": "2026-11-09T16:50:56.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 2028432060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 2076185325747,
                 "records": [
                   {
                     "run_id": "y845r7nz",
                     "source_url": "https://www.speedrun.com/stk/runs/y845r7nz"
                   }
                 ],
-                "days": 23.477222918819443
+                "days": 24.02992275170139
               }
             ]
           }
@@ -14713,24 +14713,24 @@
           "verified_at": "2024-12-21T11:04:28.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 61492420060186,
-            "total_days": 711.7178247706713,
-            "longest_reign_days": 711.7178247706713,
-            "current_reign_days": 711.7178247706713,
+            "total_duration_us": 61540173325747,
+            "total_days": 712.2705246035532,
+            "longest_reign_days": 712.2705246035532,
+            "current_reign_days": 712.2705246035532,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2024-12-21T11:04:28.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 61492420060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 61540173325747,
                 "records": [
                   {
                     "run_id": "yjek277m",
                     "source_url": "https://www.speedrun.com/stk/runs/yjek277m"
                   }
                 ],
-                "days": 711.7178247706713
+                "days": 712.2705246035532
               }
             ]
           }
@@ -14753,24 +14753,24 @@
           "verified_at": "2025-10-07T21:20:10.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 36399478060186,
-            "total_days": 421.2902553262268,
-            "longest_reign_days": 421.2902553262268,
-            "current_reign_days": 421.2902553262268,
+            "total_duration_us": 36447231325747,
+            "total_days": 421.8429551591088,
+            "longest_reign_days": 421.8429551591088,
+            "current_reign_days": 421.8429551591088,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2025-10-07T21:20:10.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 36399478060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 36447231325747,
                 "records": [
                   {
                     "run_id": "y2rqp2jm",
                     "source_url": "https://www.speedrun.com/stk/runs/y2rqp2jm"
                   }
                 ],
-                "days": 421.2902553262268
+                "days": 421.8429551591088
               }
             ]
           }
@@ -14793,24 +14793,24 @@
           "verified_at": "2025-02-16T02:20:17.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 56599071060186,
-            "total_days": 655.081840974375,
-            "longest_reign_days": 655.081840974375,
-            "current_reign_days": 655.081840974375,
+            "total_duration_us": 56646824325747,
+            "total_days": 655.6345408072569,
+            "longest_reign_days": 655.6345408072569,
+            "current_reign_days": 655.6345408072569,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2025-02-16T02:20:17.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 56599071060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 56646824325747,
                 "records": [
                   {
                     "run_id": "yje2333m",
                     "source_url": "https://www.speedrun.com/stk/runs/yje2333m"
                   }
                 ],
-                "days": 655.081840974375
+                "days": 655.6345408072569
               }
             ]
           }
@@ -14873,24 +14873,24 @@
           "verified_at": "2026-08-31T14:04:05.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 8086443060186,
-            "total_days": 93.593090974375,
-            "longest_reign_days": 93.593090974375,
-            "current_reign_days": 93.593090974375,
+            "total_duration_us": 8134196325747,
+            "total_days": 94.14579080725694,
+            "longest_reign_days": 94.14579080725694,
+            "current_reign_days": 94.14579080725694,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2026-08-31T14:04:05.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 8086443060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 8134196325747,
                 "records": [
                   {
                     "run_id": "zqoedp8y",
                     "source_url": "https://www.speedrun.com/stk/runs/zqoedp8y"
                   }
                 ],
-                "days": 93.593090974375
+                "days": 94.14579080725694
               }
             ]
           }
@@ -14939,10 +14939,10 @@
           "verified_at": "2025-12-11T15:01:00.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 32223965060186,
-            "total_days": 372.9625585669676,
-            "longest_reign_days": 356.55356551141205,
-            "current_reign_days": 356.55356551141205,
+            "total_duration_us": 32271718325747,
+            "total_days": 373.51525839984953,
+            "longest_reign_days": 357.106265344294,
+            "current_reign_days": 357.106265344294,
             "reign_count": 2,
             "reigns": [
               {
@@ -14961,15 +14961,15 @@
               {
                 "started_at": "2025-12-11T15:01:00.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 30806228060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 30853981325747,
                 "records": [
                   {
                     "run_id": "y8n0qwdy",
                     "source_url": "https://www.speedrun.com/stk/runs/y8n0qwdy"
                   }
                 ],
-                "days": 356.55356551141205
+                "days": 357.106265344294
               }
             ]
           }
@@ -15032,17 +15032,17 @@
           "verified_at": "2026-11-16T02:58:35.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 40183037060186,
-            "total_days": 465.0814474558565,
-            "longest_reign_days": 465.0814474558565,
-            "current_reign_days": 465.0814474558565,
+            "total_duration_us": 40230790325747,
+            "total_days": 465.6341472887384,
+            "longest_reign_days": 465.6341472887384,
+            "current_reign_days": 465.6341472887384,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2025-08-25T02:20:51.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 40183037060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 40230790325747,
                 "records": [
                   {
                     "run_id": "z160korm",
@@ -15057,7 +15057,7 @@
                     "source_url": "https://www.speedrun.com/stk/runs/yj0j813z"
                   }
                 ],
-                "days": 465.0814474558565
+                "days": 465.6341472887384
               }
             ]
           }
@@ -15193,24 +15193,24 @@
           "verified_at": "2024-07-01T05:00:50.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 76461438060186,
-            "total_days": 884.9703479188195,
-            "longest_reign_days": 884.9703479188195,
-            "current_reign_days": 884.9703479188195,
+            "total_duration_us": 76509191325747,
+            "total_days": 885.5230477517014,
+            "longest_reign_days": 885.5230477517014,
+            "current_reign_days": 885.5230477517014,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2024-07-01T05:00:50.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 76461438060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 76509191325747,
                 "records": [
                   {
                     "run_id": "yjonl57z",
                     "source_url": "https://www.speedrun.com/stk/runs/yjonl57z"
                   }
                 ],
-                "days": 884.9703479188195
+                "days": 885.5230477517014
               }
             ]
           }
@@ -15313,24 +15313,24 @@
           "verified_at": "2025-04-08T17:24:40.000000Z",
           "wr_history": {
             "dates_complete": true,
-            "total_duration_us": 52138408060186,
-            "total_days": 603.4537969928936,
-            "longest_reign_days": 603.4537969928936,
-            "current_reign_days": 603.4537969928936,
+            "total_duration_us": 52186161325747,
+            "total_days": 604.0064968257755,
+            "longest_reign_days": 604.0064968257755,
+            "current_reign_days": 604.0064968257755,
             "reign_count": 1,
             "reigns": [
               {
                 "started_at": "2025-04-08T17:24:40.000000Z",
                 "ended_at": null,
-                "counted_until": "2026-12-03T04:18:08.060186Z",
-                "duration_us": 52138408060186,
+                "counted_until": "2026-12-03T17:34:01.325747Z",
+                "duration_us": 52186161325747,
                 "records": [
                   {
                     "run_id": "z1vej4gz",
                     "source_url": "https://www.speedrun.com/stk/runs/z1vej4gz"
                   }
                 ],
-                "days": 603.4537969928936
+                "days": 604.0064968257755
               }
             ]
           }
@@ -18364,7 +18364,7 @@
     }
   },
   "hall_of_fame": {
-    "as_of": "2026-12-03T04:18:08.060186Z",
+    "as_of": "2026-12-03T17:34:01.325747Z",
     "rules": {
       "direction": "forward",
       "include_bonus": false,
@@ -18415,7 +18415,7 @@
         "player_key": "user:v8lg5q2j",
         "player_name": "theodorepringle",
         "qualifying_track_count": 20,
-        "total_wr_hours": 835340.3725334366,
+        "total_wr_hours": 835366.902125415,
         "median_wr_date": "2019-08-31T01:15:50.000000Z",
         "rank": 1
       },
@@ -18423,7 +18423,7 @@
         "player_key": "user:jp691l08",
         "player_name": "trolli123",
         "qualifying_track_count": 14,
-        "total_wr_hours": 212956.67781121444,
+        "total_wr_hours": 212983.2074031928,
         "median_wr_date": "2024-11-17T10:56:43.000000Z",
         "rank": 2
       },
@@ -18431,7 +18431,7 @@
         "player_key": "user:xz2vge9x",
         "player_name": "ElTuneado009",
         "qualifying_track_count": 13,
-        "total_wr_hours": 109454.98823945722,
+        "total_wr_hours": 109600.90099533806,
         "median_wr_date": "2025-09-08T22:01:19.000000Z",
         "rank": 3
       },
@@ -18455,7 +18455,7 @@
         "player_key": "user:x72mkqq8",
         "player_name": "Haenschen",
         "qualifying_track_count": 5,
-        "total_wr_hours": 29993.421961162778,
+        "total_wr_hours": 30006.686757151943,
         "median_wr_date": "2023-09-06T06:36:49.500000Z",
         "rank": 6
       },
@@ -19575,8 +19575,8 @@
           {
             "started_at": "2026-11-21T21:16:34.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 975694060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 1023447325747,
             "records": [
               {
                 "run_id": "y4d5gxdy",
@@ -19584,15 +19584,15 @@
               }
             ],
             "track": "around-the-lighthouse",
-            "hours": 271.0261278294444,
+            "hours": 284.29092381861113,
             "qualifies": false,
             "qualifies_at": "2026-12-21T21:16:34.000000Z"
           },
           {
             "started_at": "2026-10-03T19:32:55.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 5215513060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 5263266325747,
             "records": [
               {
                 "run_id": "y24noq9z",
@@ -19600,15 +19600,15 @@
               }
             ],
             "track": "black-forest",
-            "hours": 1448.7536278294444,
+            "hours": 1462.0184238186112,
             "qualifies": true,
             "qualifies_at": "2026-11-02T19:32:55.000000Z"
           },
           {
             "started_at": "2026-09-17T07:32:27.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 6641141060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 6688894325747,
             "records": [
               {
                 "run_id": "zqo8vqxy",
@@ -19616,7 +19616,7 @@
               }
             ],
             "track": "fort-magma",
-            "hours": 1844.7614056072223,
+            "hours": 1858.026201596389,
             "qualifies": true,
             "qualifies_at": "2026-10-17T07:32:27.000000Z"
           },
@@ -19655,8 +19655,8 @@
           {
             "started_at": "2026-10-02T03:46:15.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 5358713060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 5406466325747,
             "records": [
               {
                 "run_id": "z048nqey",
@@ -19664,7 +19664,7 @@
               }
             ],
             "track": "stk-enterprise",
-            "hours": 1488.5314056072223,
+            "hours": 1501.796201596389,
             "qualifies": true,
             "qualifies_at": "2026-11-01T03:46:15.000000Z"
           },
@@ -19691,8 +19691,8 @@
           {
             "started_at": "2026-10-15T03:16:05.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 4237323060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 4285076325747,
             "records": [
               {
                 "run_id": "znl5jg7y",
@@ -19700,7 +19700,7 @@
               }
             ],
             "track": "xr591",
-            "hours": 1177.034183385,
+            "hours": 1190.2989793741667,
             "qualifies": true,
             "qualifies_at": "2026-11-14T03:16:05.000000Z"
           }
@@ -19714,8 +19714,8 @@
           "xr591"
         ],
         "qualifying_track_count": 5,
-        "total_wr_duration_us": 43807531300930,
-        "total_wr_hours": 12168.758694702778,
+        "total_wr_duration_us": 44046297628735,
+        "total_wr_hours": 12235.082674648611,
         "speedrun_qualified_at": "2026-10-17T07:32:27.000000Z",
         "online_top_three_confirmed": false
       },
@@ -19759,8 +19759,8 @@
           {
             "started_at": "2025-01-20T16:37:52.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 58880416060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 58928169325747,
             "records": [
               {
                 "run_id": "y4j7jq2y",
@@ -19768,7 +19768,7 @@
               }
             ],
             "track": "antediluvian-abyss",
-            "hours": 16355.671127829444,
+            "hours": 16368.935923818612,
             "qualifies": true,
             "qualifies_at": "2025-02-19T16:37:52.000000Z"
           },
@@ -19923,8 +19923,8 @@
           {
             "started_at": "2023-11-24T21:15:51.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 95410937060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 95458690325747,
             "records": [
               {
                 "run_id": "yoovvn7y",
@@ -19936,7 +19936,7 @@
               }
             ],
             "track": "minigolf",
-            "hours": 26503.03807227389,
+            "hours": 26516.302868263054,
             "qualifies": true,
             "qualifies_at": "2023-12-24T21:15:51.000000Z"
           },
@@ -20111,8 +20111,8 @@
           "xr591"
         ],
         "qualifying_track_count": 14,
-        "total_wr_duration_us": 766644040120372,
-        "total_wr_hours": 212956.67781121444,
+        "total_wr_duration_us": 766739546651494,
+        "total_wr_hours": 212983.2074031928,
         "speedrun_qualified_at": "2023-11-04T13:44:00.000000Z",
         "online_top_three_confirmed": true
       },
@@ -21155,8 +21155,8 @@
           {
             "started_at": "2019-08-16T11:08:34.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 230317774060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 230365527325747,
             "records": [
               {
                 "run_id": "m31r56gz",
@@ -21184,7 +21184,7 @@
               }
             ],
             "track": "olivers-math-class",
-            "hours": 63977.15946116278,
+            "hours": 63990.42425715194,
             "qualifies": true,
             "qualifies_at": "2019-09-15T11:08:34.000000Z"
           },
@@ -21511,8 +21511,8 @@
           {
             "started_at": "2020-03-31T10:09:52.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 210622096060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 210669849325747,
             "records": [
               {
                 "run_id": "y4w9pwdm",
@@ -21528,7 +21528,7 @@
               }
             ],
             "track": "volcan-island",
-            "hours": 58506.13779449611,
+            "hours": 58519.402590485275,
             "qualifies": true,
             "qualifies_at": "2020-04-30T10:09:52.000000Z"
           },
@@ -21697,8 +21697,8 @@
           "zen-garden"
         ],
         "qualifying_track_count": 20,
-        "total_wr_duration_us": 3007225341120372,
-        "total_wr_hours": 835340.3725334366,
+        "total_wr_duration_us": 3007320847651494,
+        "total_wr_hours": 835366.902125415,
         "speedrun_qualified_at": "2019-07-13T05:41:32.000000Z",
         "online_top_three_confirmed": true
       },
@@ -21806,8 +21806,8 @@
           {
             "started_at": "2025-05-03T08:57:29.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 50008839060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 50056592325747,
             "records": [
               {
                 "run_id": "y8g9251z",
@@ -21815,7 +21815,7 @@
               }
             ],
             "track": "old-mine",
-            "hours": 13891.344183385,
+            "hours": 13904.608979374167,
             "qualifies": true,
             "qualifies_at": "2025-06-02T08:57:29.000000Z"
           },
@@ -21845,8 +21845,8 @@
           "zen-garden"
         ],
         "qualifying_track_count": 5,
-        "total_wr_duration_us": 107976319060186,
-        "total_wr_hours": 29993.421961162778,
+        "total_wr_duration_us": 108024072325747,
+        "total_wr_hours": 30006.686757151943,
         "speedrun_qualified_at": "2022-12-20T09:06:54.000000Z",
         "online_top_three_confirmed": true
       },
@@ -21906,8 +21906,8 @@
           {
             "started_at": "2024-12-06T05:08:16.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 62809792060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 62857545325747,
             "records": [
               {
                 "run_id": "ydvq00xy",
@@ -21927,15 +21927,15 @@
               }
             ],
             "track": "candela-city",
-            "hours": 17447.164461162778,
+            "hours": 17460.429257151944,
             "qualifies": true,
             "qualifies_at": "2025-01-05T05:08:16.000000Z"
           },
           {
             "started_at": "2025-09-23T00:51:52.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 37682776060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 37730529325747,
             "records": [
               {
                 "run_id": "mkrlvwlz",
@@ -21943,7 +21943,7 @@
               }
             ],
             "track": "cocoa-temple",
-            "hours": 10467.43779449611,
+            "hours": 10480.702590485278,
             "qualifies": true,
             "qualifies_at": "2025-10-23T00:51:52.000000Z"
           },
@@ -21966,8 +21966,8 @@
           {
             "started_at": "2025-10-26T17:13:03.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 34772705060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 34820458325747,
             "records": [
               {
                 "run_id": "yo5k1ndz",
@@ -21975,7 +21975,7 @@
               }
             ],
             "track": "cornfield-crossing",
-            "hours": 9659.084738940555,
+            "hours": 9672.349534929723,
             "qualifies": true,
             "qualifies_at": "2025-11-25T17:13:03.000000Z"
           },
@@ -21998,8 +21998,8 @@
           {
             "started_at": "2025-10-05T09:44:21.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 36614027060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 36661780325747,
             "records": [
               {
                 "run_id": "yw5p1npy",
@@ -22011,15 +22011,15 @@
               }
             ],
             "track": "gran-paradiso-island",
-            "hours": 10170.56307227389,
+            "hours": 10183.827868263055,
             "qualifies": true,
             "qualifies_at": "2025-11-04T09:44:21.000000Z"
           },
           {
             "started_at": "2026-09-23T19:08:51.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 6080957060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 6128710325747,
             "records": [
               {
                 "run_id": "mkn15xxm",
@@ -22027,7 +22027,7 @@
               }
             ],
             "track": "hacienda",
-            "hours": 1689.1547389405555,
+            "hours": 1702.4195349297222,
             "qualifies": true,
             "qualifies_at": "2026-10-23T19:08:51.000000Z"
           },
@@ -22050,8 +22050,8 @@
           {
             "started_at": "2026-11-07T03:38:21.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 2248787060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 2296540325747,
             "records": [
               {
                 "run_id": "m34ed4wz",
@@ -22059,7 +22059,7 @@
               }
             ],
             "track": "nessies-pond",
-            "hours": 624.6630722738889,
+            "hours": 637.9278682630555,
             "qualifies": false,
             "qualifies_at": "2026-12-07T03:38:21.000000Z"
           },
@@ -22098,8 +22098,8 @@
           {
             "started_at": "2026-11-09T16:50:56.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 2028432060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 2076185325747,
             "records": [
               {
                 "run_id": "y845r7nz",
@@ -22107,7 +22107,7 @@
               }
             ],
             "track": "northern-resort",
-            "hours": 563.4533500516667,
+            "hours": 576.7181460408333,
             "qualifies": false,
             "qualifies_at": "2026-12-09T16:50:56.000000Z"
           },
@@ -22130,8 +22130,8 @@
           {
             "started_at": "2024-12-21T11:04:28.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 61492420060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 61540173325747,
             "records": [
               {
                 "run_id": "yjek277m",
@@ -22139,15 +22139,15 @@
               }
             ],
             "track": "ravenbridge-mansion",
-            "hours": 17081.22779449611,
+            "hours": 17094.49259048528,
             "qualifies": true,
             "qualifies_at": "2025-01-20T11:04:28.000000Z"
           },
           {
             "started_at": "2025-02-16T02:20:17.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 56599071060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 56646824325747,
             "records": [
               {
                 "run_id": "yje2333m",
@@ -22155,15 +22155,15 @@
               }
             ],
             "track": "shifting-sands",
-            "hours": 15721.964183385,
+            "hours": 15735.228979374167,
             "qualifies": true,
             "qualifies_at": "2025-03-18T02:20:17.000000Z"
           },
           {
             "started_at": "2026-08-31T14:04:05.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 8086443060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 8134196325747,
             "records": [
               {
                 "run_id": "zqoedp8y",
@@ -22171,7 +22171,7 @@
               }
             ],
             "track": "snow-peak",
-            "hours": 2246.234183385,
+            "hours": 2259.4989793741665,
             "qualifies": true,
             "qualifies_at": "2026-09-30T14:04:05.000000Z"
           },
@@ -22194,8 +22194,8 @@
           {
             "started_at": "2025-08-25T02:20:51.000000Z",
             "ended_at": null,
-            "counted_until": "2026-12-03T04:18:08.060186Z",
-            "duration_us": 40183037060186,
+            "counted_until": "2026-12-03T17:34:01.325747Z",
+            "duration_us": 40230790325747,
             "records": [
               {
                 "run_id": "z160korm",
@@ -22211,7 +22211,7 @@
               }
             ],
             "track": "zen-garden",
-            "hours": 11161.954738940556,
+            "hours": 11175.219534929722,
             "qualifies": true,
             "qualifies_at": "2025-09-24T02:20:51.000000Z"
           }
@@ -22233,8 +22233,8 @@
           "zen-garden"
         ],
         "qualifying_track_count": 13,
-        "total_wr_duration_us": 394037957662046,
-        "total_wr_hours": 109454.98823945722,
+        "total_wr_duration_us": 394563243583217,
+        "total_wr_hours": 109600.90099533806,
         "speedrun_qualified_at": "2025-01-20T11:06:28.000000Z",
         "online_top_three_confirmed": true
       },
